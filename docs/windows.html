@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>下載狸注音 Windows 0.4.0｜繁體注音輸入法</title>
+<meta name="description" content="Windows x64 正式版，內建 V3＋Lili-Base。下載安裝程式或完整 ZIP、核對 SHA-256、開啟本機 AI 智慧選字。">
+<style>
+  :root {
+    --bg: #ffffff; --fg: #1a1a1c; --muted: #6a6a70; --line: #e4e4e8;
+    --card: #f7f7f9; --accent: #8a5a3c; --accent-fg: #ffffff; --warn-bg: #fdf6e8; --warn-line: #e8d5a8;
+    --mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, monospace;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #131315; --fg: #ededf0; --muted: #9a9aa2; --line: #2c2c31;
+      --card: #1c1c20; --accent: #c08a63; --accent-fg: #1a1a1c; --warn-bg: #262019; --warn-line: #4a3c26;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font: 16px/1.75 -apple-system, BlinkMacSystemFont, "PingFang TC", "Noto Sans TC", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 24px 96px; }
+  header { text-align: center; padding: 72px 0 48px; }
+  header img { width: 112px; height: 112px; display: block; margin: 0 auto 20px; }
+  h1 { font-size: 2.1rem; margin: 0 0 8px; letter-spacing: .02em; }
+  .tag { color: var(--muted); font-size: 1.05rem; margin: 0; }
+  .dl {
+    display: inline-block; margin: 32px 0 12px; padding: 14px 36px;
+    background: var(--accent); color: var(--accent-fg); text-decoration: none;
+    border-radius: 10px; font-weight: 600; font-size: 1.05rem;
+  }
+  .dl:hover { opacity: .88; }
+  .meta { color: var(--muted); font-size: .875rem; margin: 0; }
+  h2 { font-size: 1.2rem; margin: 48px 0 12px; padding-top: 24px; border-top: 1px solid var(--line); }
+  h3 { font-size: 1rem; margin: 24px 0 6px; }
+  p, li { margin: 8px 0; }
+  ul, ol { padding-left: 1.4em; }
+  code, .hash { font-family: var(--mono); font-size: .82rem; }
+  .hash {
+    display: block; background: var(--card); border: 1px solid var(--line);
+    border-radius: 8px; padding: 10px 12px; margin: 8px 0 0;
+    overflow-x: auto; white-space: nowrap; color: var(--muted);
+  }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: .95rem; }
+  td { padding: 9px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+  td:first-child { color: var(--muted); width: 34%; padding-right: 16px; }
+  .note {
+    background: var(--card); border: 1px solid var(--line);
+    border-radius: 10px; padding: 16px 20px; margin: 16px 0;
+  }
+  .note.warn { background: var(--warn-bg); border-color: var(--warn-line); }
+  .note h3 { margin-top: 0; }
+  .note :last-child { margin-bottom: 0; }
+  pre {
+    background: var(--bg); border: 1px solid var(--line); border-radius: 6px;
+    padding: 10px 12px; overflow-x: auto; font-family: var(--mono); font-size: .82rem; margin: 10px 0;
+  }
+  footer { border-top: 1px solid var(--line); margin-top: 64px; padding-top: 24px; color: var(--muted); font-size: .85rem; }
+  a { color: var(--accent); }
+  body { font-family: "Segoe UI", "Microsoft JhengHei", sans-serif; }
+  nav { display:flex; justify-content:space-between; align-items:center; gap:12px; padding:22px 0; border-bottom:1px solid var(--line); }
+  nav a:first-child { text-decoration:none; color:var(--fg); font-weight:700; font-size:1.2rem; }
+  header { text-align:left; padding:42px 0 12px; }
+  header .version { display:inline-block; font-size:.88rem; color:var(--accent); font-weight:600; margin:0 0 8px; }
+  h1 { font-size:clamp(1.65rem,5vw,2.3rem); line-height:1.3; margin-bottom:14px; }
+  h2 { margin-top:32px; }
+  .actions { display:flex; gap:12px; flex-wrap:wrap; margin:22px 0 10px; }
+  .actions a { margin:0; padding:12px 20px; border:1px solid var(--accent); font-size:1rem; }
+  .actions a + a { background:transparent; color:var(--accent); }
+  code { overflow-wrap:anywhere; }
+  .digest { display:block; border:1px solid var(--line); padding:12px; border-radius:8px; background:var(--card); font-size:.93rem; }
+  li + li { margin-top:12px; }
+  a:focus-visible { outline:3px solid var(--accent); outline-offset:4px; }
+  @media (max-width:540px) {
+    .wrap { padding:0 18px 60px; }
+    header { padding-top:28px; }
+    .actions a { width:100%; text-align:center; }
+    .note { padding:14px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav aria-label="平台選擇"><a href="./">狸注音</a><a href="./#macos">下載 macOS 版</a></nav>
+<main>
+<header>
+  <p class="version">Windows x64 ・ 0.4.0 正式版</p>
+  <h1>狸注音 Windows 版</h1>
+  <p>內建 V3＋Lili-Base。開啟 AI 智慧選字後，每次最多比較 16 個整句候選，選字在電腦上完成，不必另外下載模型。</p>
+  <div class="actions">
+    <a class="dl" href="https://github.com/funkeyyou/LiliBopomofo-models/releases/download/windows-v0.4.0/LiliBopomofo-0.4.0-Windows-x64-Setup.exe">下載安裝程式（113.8 MB）</a>
+    <a class="dl" href="https://github.com/funkeyyou/LiliBopomofo-models/releases/download/windows-v0.4.0/LiliBopomofo-0.4.0-Windows-x64.zip">完整 ZIP（72.3 MB）</a>
+  </div>
+  <a href="https://github.com/funkeyyou/LiliBopomofo-models/releases/tag/windows-v0.4.0">GitHub 版本說明</a> · <a href="https://github.com/funkeyyou/LiliBopomofo-models/releases/download/windows-v0.4.0/SHA256SUMS.txt">所有檔案的 SHA-256</a>
+</header>
+<div class="note warn">
+  <strong>安裝前請先核對檔案。</strong>
+  <p>本版未做 Windows 程式碼簽章，系統可能顯示「未知的發行者」。若雜湊值不符，請勿執行。</p>
+</div>
+<h2>安裝與更新</h2>
+<ol>
+  <li>選一種格式下載即可。直接執行 EXE，或將 ZIP <strong>完整解壓縮</strong>後執行裡面的 <code>LiliSetup.exe</code>，保留 <code>LiliBaseV3</code> 子目錄。註冊輸入法需要系統管理員權限。</li>
+  <li>重新開啟要打字的程式，或登出再登入。按 <strong>Win＋空白鍵</strong> 切換到狸注音。更新不會清空個人詞庫。</li>
+  <li>在輸入法圖示按右鍵，勾選「<strong>AI 智慧選字</strong>」。若曾指定 GGUF，把偏好設定的「自訂 GGUF 路徑」留白即可使用內建模型。選單會顯示模型與運作狀態。</li>
+</ol>
+<p>需要 x64 版 Windows 及 Visual C++ 執行階段。若系統提示缺少 <code>VCRUNTIME140</code> 或 <code>MSVCP140</code>，請先安裝 <a href="https://learn.microsoft.com/zh-tw/cpp/windows/latest-supported-vc-redist?view=msvc-170">Microsoft Visual C++ v14 轉散發套件（x64）</a>。</p>
+<h2>核對安裝程式</h2>
+<p>在下載資料夾開啟 PowerShell，執行以下指令：</p>
+<pre><code>Get-FileHash .\LiliBopomofo-0.4.0-Windows-x64-Setup.exe -Algorithm SHA256</code></pre>
+<p>EXE 的 SHA-256（不分大小寫）</p>
+<code class="digest">7fd0ec3506b472f00aa7f1ba1231302c9c293c6a552ef7cdf14f5135af0f8863</code>
+<p>ZIP 的 SHA-256</p>
+<code class="digest">0d8a27506f8c66f72fc658c4cad6436ce078e09b3cf1bf4d21cf4b1e7fe945c9</code>
+<h2>這一版還改了什麼？</h2>
+<ul>
+  <li>依打字節奏決定何時選字。進入手動選字、移動游標、換欄或已送出時，捨棄過期的重排結果。</li>
+  <li>程式有標示密碼或 PIN 欄位時，按鍵直接交給程式，不會替整個輸入法切換模式。沒有提供欄位資訊的程式仍可能需要手動切換。</li>
+  <li>AI 選字使用本機 CPU。翻譯等另行設定的雲端功能不屬於本機選字。</li>
+</ul>
+</main>
+<footer><a href="./">回到所有平台</a> · <a href="https://github.com/funkeyyou/LiliBopomofo-models/issues">回報問題</a></footer>
+</div>
+</body>
+</html>
