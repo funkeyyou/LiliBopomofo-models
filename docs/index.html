@@ -96,8 +96,8 @@
     </section>
     <section class="platform" aria-labelledby="macos">
       <h2 id="macos">macOS</h2>
-  <a class="dl" href="https://github.com/funkeyyou/LiliBopomofo-models/releases/download/app-r2334/LiliBopomofo-r2334.dmg">下載 狸注音 r2334</a>
-  <p class="meta">15.6 MB ｜ macOS 12.0 以上 ｜ Intel 與 Apple Silicon 皆可 ｜ 已通過 Apple 公證</p>
+  <a class="dl" href="https://github.com/funkeyyou/LiliBopomofo-models/releases/download/app-r2335/LiliBopomofo-r2335.dmg">下載 狸注音 r2335</a>
+  <p class="meta">30.5 MB ｜ macOS 12.0 以上 ｜ Intel 與 Apple Silicon 皆可 ｜ 已通過 Apple 公證</p>
       <a class="info" href="#mac-install">macOS 安裝與驗證</a>
     </section>
   </div>
@@ -109,8 +109,9 @@
 <p>你挑過的字，關機重開之後還記得。不會每隔一段時間又要把同一個字挑一次。</p>
 
 <h3>AI 智慧選字（選配，預設關閉）</h3>
-<p>整句一起判斷該用哪些字，而不是逐字猜。<strong>模型與運算全部在你的電腦上</strong>，
-不連伺服器。你不主動開啟，它不會下載、也不會連網。</p>
+<p>輸入法會按照你的打字節奏，在停頓時比較最多 16 個整句候選。中英混打時，英文與數字會保留原樣。
+你手動加入的詞一旦出現在組字中，智慧選字就會保留它，你也可以再手動改選。</p>
+<p><strong>智慧選字在你的電腦上運算。</strong>開啟後會先請你同意下載模型，下載完成就能離線使用。</p>
 
 <h3>不會把你打的字送出去</h3>
 <p>選字記憶存在你自己的電腦裡，權限只有你讀得到，而且不列入 Time Machine 備份。</p>
@@ -119,7 +120,7 @@
 <table>
   <tr><td>作業系統</td><td>macOS 12.0 以上</td></tr>
   <tr><td>處理器</td><td>Intel 與 Apple Silicon 皆可（universal）</td></tr>
-  <tr><td>AI 智慧選字</td><td>建議 16 GB 以上記憶體。啟用時另外下載約 344 MB 的模型，可隨時關閉並刪除。<br>記憶體不足的機器仍可正常使用輸入法，只是不提供這項功能。</td></tr>
+  <tr><td>AI 智慧選字</td><td>新版 V3＋Lili-Base 需 macOS 13.3 以上，首次啟用另下載約 66 MB，可隨時停用。</td></tr>
 </table>
 
 <h2 id="mac-install">安裝 macOS 版</h2>
@@ -127,6 +128,7 @@
   <li>打開下載到的 DMG，雙擊「<strong>安裝狸注音</strong>」。</li>
   <li>到 <strong>系統設定 → 鍵盤 → 輸入方式</strong>，確認「狸注音」在清單裡。</li>
   <li>用 <code>Ctrl + Space</code> 或右上角的輸入法選單切換到狸注音。</li>
+  <li>使用 macOS 13.3 以上且從 r2334 或更早版本升級時，請在輸入法選單重新開啟「AI 智慧選字」並同意下載新模型。原有詞彙與選字記憶會保留。</li>
 </ol>
 
 <div class="note warn">
@@ -149,7 +151,7 @@
 <h2>驗證下載的檔案</h2>
 <p>輸入法看得到你打的每一個字，所以你有理由確認拿到的是原本那個檔案。
 在終端機執行 <code>shasum -a 256</code>，結果應該與下面完全相同：</p>
-<code class="hash">c9db49a08f3ada3eee8ba241d411385b1a62c83bf580a7eedfe517db2cd29183</code>
+<code class="hash">01c42f73afdd223d6c403954f9d6173831d2f204dc70cc0291045e1dc4857326</code>
 
 <h2>更新</h2>
 <p><strong>這一版沒有自動更新。</strong>不會有任何檢查更新的連線，也不會跳通知。
