@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>下載狸注音 Windows 0.4.0｜繁體注音輸入法</title>
+<title>下載狸注音 Windows 0.4.1｜繁體注音輸入法</title>
 <meta name="description" content="Windows x64 正式版，內建 V3＋Lili-Base。下載安裝程式或完整 ZIP、核對 SHA-256、開啟本機 AI 智慧選字。">
 <style>
   :root {
@@ -88,14 +88,14 @@
 <nav aria-label="平台選擇"><a href="./">狸注音</a><a href="./#macos">下載 macOS 版</a></nav>
 <main>
 <header>
-  <p class="version">Windows x64 ・ 0.4.0 正式版</p>
+  <p class="version">Windows x64 ・ 0.4.1 正式版</p>
   <h1>狸注音 Windows 版</h1>
   <p>內建 V3＋Lili-Base。開啟 AI 智慧選字後，每次最多比較 16 個整句候選，選字在電腦上完成，不必另外下載模型。</p>
   <div class="actions">
-    <a class="dl" href="https://github.com/funkeyyou/LiliBopomofo-models/releases/download/windows-v0.4.0/LiliBopomofo-0.4.0-Windows-x64-Setup.exe">下載安裝程式（113.8 MB）</a>
-    <a class="dl" href="https://github.com/funkeyyou/LiliBopomofo-models/releases/download/windows-v0.4.0/LiliBopomofo-0.4.0-Windows-x64.zip">完整 ZIP（72.3 MB）</a>
+    <a class="dl" href="https://github.com/funkeyyou/LiliBopomofo-models/releases/download/windows-v0.4.1/LiliBopomofo-0.4.1-Windows-x64-Setup.exe">下載安裝程式（113.8 MB）</a>
+    <a class="dl" href="https://github.com/funkeyyou/LiliBopomofo-models/releases/download/windows-v0.4.1/LiliBopomofo-0.4.1-Windows-x64.zip">完整 ZIP（72.3 MB）</a>
   </div>
-  <a href="https://github.com/funkeyyou/LiliBopomofo-models/releases/tag/windows-v0.4.0">GitHub 版本說明</a> · <a href="https://github.com/funkeyyou/LiliBopomofo-models/releases/download/windows-v0.4.0/SHA256SUMS.txt">所有檔案的 SHA-256</a>
+  <a href="https://github.com/funkeyyou/LiliBopomofo-models/releases/tag/windows-v0.4.1">GitHub 版本說明</a> · <a href="https://github.com/funkeyyou/LiliBopomofo-models/releases/download/windows-v0.4.1/SHA256SUMS.txt">所有檔案的 SHA-256</a>
 </header>
 <div class="note warn">
   <strong>安裝前請先核對檔案。</strong>
@@ -110,16 +110,17 @@
 <p>需要 x64 版 Windows 及 Visual C++ 執行階段。若系統提示缺少 <code>VCRUNTIME140</code> 或 <code>MSVCP140</code>，請先安裝 <a href="https://learn.microsoft.com/zh-tw/cpp/windows/latest-supported-vc-redist?view=msvc-170">Microsoft Visual C++ v14 轉散發套件（x64）</a>。</p>
 <h2>核對安裝程式</h2>
 <p>在下載資料夾開啟 PowerShell，執行以下指令：</p>
-<pre><code>Get-FileHash .\LiliBopomofo-0.4.0-Windows-x64-Setup.exe -Algorithm SHA256</code></pre>
+<pre><code>Get-FileHash .\LiliBopomofo-0.4.1-Windows-x64-Setup.exe -Algorithm SHA256</code></pre>
 <p>EXE 的 SHA-256（不分大小寫）</p>
-<code class="digest">7fd0ec3506b472f00aa7f1ba1231302c9c293c6a552ef7cdf14f5135af0f8863</code>
+<code class="digest">1a427ffb26db95567d27334d2f298e45a92dbd38d523616c936f784bb309f76b</code>
 <p>ZIP 的 SHA-256</p>
-<code class="digest">0d8a27506f8c66f72fc658c4cad6436ce078e09b3cf1bf4d21cf4b1e7fe945c9</code>
-<h2>這一版還改了什麼？</h2>
+<code class="digest">cd19be9b55c95c1b8e3f78d725a655165de806d2175c9d551f49db66b868c081</code>
+<h2>0.4.1 的選字修正</h2>
 <ul>
-  <li>依打字節奏決定何時選字。進入手動選字、移動游標、換欄或已送出時，捨棄過期的重排結果。</li>
-  <li>程式有標示密碼或 PIN 欄位時，按鍵直接交給程式，不會替整個輸入法切換模式。沒有提供欄位資訊的程式仍可能需要手動切換。</li>
-  <li>AI 選字使用本機 CPU。翻譯等另行設定的雲端功能不屬於本機選字。</li>
+  <li>命中手動詞庫的人名或詞彙後，AI 不再拆開或替換它。仍可自行打開候選改選，機器自動學到的詞不會被強制鎖定。</li>
+  <li>混打網址、英文及數字時，連續的英數和符號只在評分時合併成一個分隔符。畫面與送出的字串保留原本的大小寫和標點。</li>
+  <li>輸入至少三個完整注音音節才重排。AI 不會把含有新詞表外字元的候選推到第一位，手選罕字則會保留。</li>
+  <li>沿用 0.4.0 的 V3＋Lili-Base 與 16 候選，不必重抓模型或重設偏好。</li>
 </ul>
 </main>
 <footer><a href="./">回到所有平台</a> · <a href="https://github.com/funkeyyou/LiliBopomofo-models/issues">回報問題</a></footer>

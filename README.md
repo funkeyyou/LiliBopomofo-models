@@ -2,14 +2,14 @@
 
 [狸注音](https://funkeyyou.github.io/LiliBopomofo-models/) 的正式安裝檔、裝置端選字模型與 macOS 使用的簽章 manifest。
 
-## Windows x64 0.4.0
+## Windows x64 0.4.1
 
-[下載安裝程式（113.8 MB）](https://github.com/funkeyyou/LiliBopomofo-models/releases/download/windows-v0.4.0/LiliBopomofo-0.4.0-Windows-x64-Setup.exe) · [ZIP（72.3 MB）](https://github.com/funkeyyou/LiliBopomofo-models/releases/download/windows-v0.4.0/LiliBopomofo-0.4.0-Windows-x64.zip) ·
-[安裝與啟用](https://funkeyyou.github.io/LiliBopomofo-models/windows.html) · [GitHub Release](https://github.com/funkeyyou/LiliBopomofo-models/releases/tag/windows-v0.4.0)
+[下載安裝程式（113.8 MB）](https://github.com/funkeyyou/LiliBopomofo-models/releases/download/windows-v0.4.1/LiliBopomofo-0.4.1-Windows-x64-Setup.exe) · [ZIP（72.3 MB）](https://github.com/funkeyyou/LiliBopomofo-models/releases/download/windows-v0.4.1/LiliBopomofo-0.4.1-Windows-x64.zip) ·
+[安裝與啟用](https://funkeyyou.github.io/LiliBopomofo-models/windows.html) · [GitHub Release](https://github.com/funkeyyou/LiliBopomofo-models/releases/tag/windows-v0.4.1)
 
-Windows 安裝程式未簽章，請先比對 [SHA-256](https://github.com/funkeyyou/LiliBopomofo-models/releases/download/windows-v0.4.0/SHA256SUMS.txt)。兩種格式都已內建 V3＋Lili-Base，
+Windows 安裝程式未簽章，請先比對 [SHA-256](https://github.com/funkeyyou/LiliBopomofo-models/releases/download/windows-v0.4.1/SHA256SUMS.txt)。兩種格式都已內建 V3＋Lili-Base，
 不必另裝模型。右鍵開啟「AI 智慧選字」，自訂 GGUF 路徑留白，即可在本機比較最多 16 個整句候選。
-[跨平台模型包](https://github.com/funkeyyou/LiliBopomofo-models/releases/download/windows-v0.4.0/LiliBopomofo-V3-Base-0.4.0-models.zip) 供開發整合使用，不是 macOS 安裝檔，不能直接替換 GGUF。
+[跨平台模型包](https://github.com/funkeyyou/LiliBopomofo-models/releases/download/windows-v0.4.1/LiliBopomofo-V3-Base-0.4.0-models.zip) 沿用 0.4.0 的模型檔，供開發整合使用，不是 macOS 安裝檔，不能直接替換 GGUF。
 
 ## macOS 模型檔案
 
